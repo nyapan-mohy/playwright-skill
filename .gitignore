@@ -1,0 +1,13 @@
+node_modules/
+dist/
+playwright-output/
+*.log
+.env
+.DS_Store
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+.vscode/
+.idea/
